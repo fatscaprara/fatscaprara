@@ -1,5 +1,7 @@
-![Fabio Caprara. Produto, software e IA.](./capa.svg)
+![Fabio Caprara, CEO da Plataforma CERA e da Wizoom Play. Encontro presencial da Wizoom Experience.](./capa.jpg)
 
-Passei da engenharia de software para a estratégia de produto. Ainda gosto de abrir o código quando uma ferramenta que uso no dia a dia para de funcionar.
+Vim da engenharia de software. Hoje, como CEO da **[Plataforma CERA](https://plataformacera.com.br/)** e da **[Wizoom Play](https://wizoomplay.com/)**, lidero a estratégia das duas empresas e trabalho de perto com os times de produto e tecnologia.
 
-Na [Mentoria Domus](https://mentoriadomus.com), ensino empreendedores a usar IA no trabalho. Também desenvolvo ferramentas para os alunos, como o [Domus Cut](https://mentoriadomus.com/domus-cut), um editor de vídeo para assinantes.
+Um exemplo de como as duas empresas se encontram: na Wizoom Play, nossos alunos aprendem a fazer um polimento profissional. Na CERA, o dono da estética calcula quanto cobrar por esse polimento, envia o orçamento ao cliente e acompanha o resultado financeiro do serviço.
+
+Já são **mais de 65 mil contas empresariais criadas na CERA**. Boa parte do meu trabalho é ouvir quem está no dia a dia dessas empresas e decidir quais problemas vamos resolver a seguir.
